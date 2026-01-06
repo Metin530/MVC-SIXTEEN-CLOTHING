@@ -1,0 +1,517 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\mvc sixteen clothing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:mvc sixteen clothing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\migrations\\20260106102025_createdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:migrations\\20260106102025_createdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|c:\\users\\metin\\source\\repos\\mvc sixteen clothing\\migrations\\20260106101655_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{469277B8-0E09-4EC0-8B38-E98BB17FD2DF}|MVC SIXTEEN CLOTHING.csproj|solutionrelative:migrations\\20260106101655_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T11:35:39.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T11:13:07.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T21:49:12.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T01:19:13.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAABkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T21:59:09.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T11:48:35.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T11:13:41.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T11:13:00.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T12:10:31.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAwwCsBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T11:46:21.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T11:47:34.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T11:13:21.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4BAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T11:11:36.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T11:07:00.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T11:06:14.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-06T10:23:14.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T22:03:05.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Contact\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "Views\\Contact\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T22:03:15.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260106102025_CreateDb.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Migrations\\20260106102025_CreateDb.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260106102025_CreateDb.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Migrations\\20260106102025_CreateDb.cs",
+              "RelativeToolTip": "Migrations\\20260106102025_CreateDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:20:25.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260106101655_Init.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Migrations\\20260106101655_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260106101655_Init.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Migrations\\20260106101655_Init.cs",
+              "RelativeToolTip": "Migrations\\20260106101655_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T10:16:55.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AboutController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Controllers\\AboutController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AboutController.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Controllers\\AboutController.cs",
+              "RelativeToolTip": "Controllers\\AboutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T01:22:22.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T01:22:02.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T09:59:11.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T01:23:04.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T01:25:57.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MVC SIXTEEN CLOTHING.csproj",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\MVC SIXTEEN CLOTHING.csproj",
+              "RelativeDocumentMoniker": "MVC SIXTEEN CLOTHING.csproj",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\MVC SIXTEEN CLOTHING.csproj",
+              "RelativeToolTip": "MVC SIXTEEN CLOTHING.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T10:06:50.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T01:23:30.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\About\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\About\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Views\\About\\Index.cshtml",
+              "RelativeToolTip": "Views\\About\\Index.cshtml",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAkwA8BAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T22:03:24.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\ViewModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\ViewModels\\HomeVM.cs",
+              "RelativeToolTip": "ViewModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T21:56:11.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T21:55:09.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\MVC SIXTEEN CLOTHING\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T21:52:09.863Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
